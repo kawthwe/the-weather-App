@@ -1,0 +1,136 @@
+/* body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #0b0f18, #1b2431);
+  color: #fff;
+  text-align: center;
+}
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img{
+    color: #009ad8;
+    height: 38px;
+    width: 64px;
+
+
+}
+.logo h1 {
+  margin: 0;
+  margin: bottom 5px;
+  font-size: 1.14em;
+}
+.logo p{
+    font-size: 0.7142857143em;
+    display: block;
+    color: #bfc1c8;
+}
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  border-radius: 50%;
+  padding: 5px 25px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  color: white;
+  transition: 0.3s ease;
+  font-weight: 400;
+
+}
+nav a.active, nav a:hover {
+    border-color: #009ad8;
+    color: #009ad8;
+}
+#hero-img{
+    background-image:url(/img/banner.png);
+    z-index: 2;
+    background-size: cover;
+    width: 100%;
+    min-height: 350px;
+}
+/* Search Section */
+
+.search-section {
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+ position: relative;
+   }
+
+.search-section input {
+  width: 100%;
+  padding: 20px 50px 20px 20px;
+  margin-top: 60px;
+background-color: #1e202b;
+color: #fff;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-section button {
+  background: #00bfff;
+  border: none;
+  color: white;
+  position: absolute;
+   border-radius: 30px;
+  top: 65px;
+  right: 5px;
+  bottom: 5px;
+  padding:0px 40px;
+  cursor: pointer;
+ border: 2px solid transparent;
+
+}
+
+.search-section button:hover {
+  background: #0088cc;
+}
+/* Weather Cards */
+.weather-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+  z-index: 3;
+}
+
+.card {
+  background: rgba(135, 129, 150, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.card.today {
+  width: 260px;
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+}
+
+.card h3, .card h2, .card h1 {
+  margin: 10px 0;
+  color: #0088cc;
+  background: rgba(61, 59, 59, 0.3);
+}
+
+.card p {
+  color: #a8c8ff;
+}

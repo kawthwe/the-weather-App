@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    <title>Weather App</title>
+    <link rel="icon" type="image/x-icon" href="imgs/New imgs/01.jpg" />
+    
+  </head>
+  <body>
+    <!-- <nav class="navbar navbar-expand-lg bg-black navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">HATTRICK</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#HOME"
+                >Home</a
+              >
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav> -->
+   <div class="container">
+    <header>
+    <div class="logo">
+<img src="img/logo@2x.png" alt="">
+        <div>
+        <h1>Weather</h1>
+        <p>tagline goes here</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">News</a>
+      <a href="#">Live cameras</a>
+      <a href="#">Photos</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header></div>
+    
+<section id="hero-img">
+
+      <div class="hero" >
+				<div class="container">
+				 <section class="search-section">
+                  <input type="text" id="searchInput"  placeholder="Enter city name... ">
+                    <button id="findBtn" >Find</button>
+  
+
+				</div>
+			
+        <div class="container">
+<section id="weather-container" class="weather-container">
+
+    <div class="card today">
+      <h3 id="city-name">City</h3>
+      <p id="condition">Condition</p>
+            <img id="icon2" src="img/116.webp" alt="">
+
+    </div>
+
+    <div class="card" id="day1">
+      <h3>Tomorrow</h3>
+      <h2 id="temp1">--°C</h2>
+      <img id="icon1" src="img/113.webp" alt="">
+      <p id="condition1"></p>
+    </div>
+
+ <div class="card" id="day2">
+      <h3>After Tomorrow</h3>
+      <h2 id="temp2">--°C</h2>
+      <img id="icon2" src="img/116.webp" alt="">
+      <p id="condition2"></p>
+    </div>
+  </section>
+
+</div>
+</section>
+</div>
+      <script src="js/main.js"></script>  
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
